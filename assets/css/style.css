@@ -1,0 +1,184 @@
+/* ----------------------------------
+   Global & Layout
+   ---------------------------------- */
+body {
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+}
+.container {
+    max-width: 960px;
+}
+
+/* glassmorphism cards used throughout */
+.card-glass {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    border: none;
+    backdrop-filter: blur(8px);
+}
+
+/* navigation */
+.navbar-custom {
+    background: rgba(255,255,255,0.8);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* pills/tab styles */
+.nav-pills .nav-link.active {
+    background-color: #4facfe;
+}
+
+/* buttons */
+.btn-primary {
+    background-image: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+    border: none;
+}
+.btn-success {
+    background-image: linear-gradient(to right, #43e97b 0%, #38f9d7 100%);
+    border: none;
+}
+
+/* tables */
+.table-custom {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table-custom th,
+.table-custom td {
+    padding: 0.75rem;
+}
+.table-custom tr:nth-child(odd) {
+    background-color: rgba(255,255,255,0.8);
+}
+.table-custom tr:hover {
+    background-color: rgba(102, 126, 234, 0.2);
+    transition: background-color 0.3s;
+}
+.table-custom tr.editable {
+    background-color: rgba(255, 255, 0, 0.15);
+}
+.badge-custom {
+    padding: 0.4em 0.6em;
+    border-radius: 0.4rem;
+    font-size: 0.85rem;
+}
+
+/* forms */
+.form-control {
+    border-radius: 8px;
+}
+
+/* utility */
+.text-center {
+    text-align: center;
+}
+.mt-3 { margin-top: 1rem; }
+.mt-5 { margin-top: 3rem; }
+.mb-4 { margin-bottom: 1.5rem; }
+.shadow { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+
+/* chart & header styles (logo removed) */
+.dashboard-chart {
+    max-width: 380px;
+    margin: 0.5rem auto 1rem auto;
+}
+
+/* card header style to make forms look cleaner */
+.card .card-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+/* compact spacing for form headers */
+.card .card-body-compact {
+    padding-top: 0.5rem;
+    padding-bottom: 1rem;
+}
+
+/* statistik cards */
+.stat-card {
+    padding: 1rem 0;
+}
+.stat-card .badge {
+    font-size: 1.2rem;
+}
+
+/* action buttons kecil */
+.btn-sm {
+    margin-right: 0.25rem;
+}
+
+/* form styling improvements */
+.form-label {
+    color: #333;
+    margin-bottom: 0.4rem;
+}
+.form-control-sm {
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 0.95rem;
+}
+.form-control-sm:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 0 0.2rem rgba(79, 172, 254, 0.15);
+}
+
+/* rating form styling */
+.rating-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.form-rating {
+    max-width: 140px;
+    font-size: 0.9rem;
+}
+.form-rating option {
+    font-size: 0.9rem;
+}
+
+/* table improvements */
+table.table-sm th {
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.6rem 0.5rem;
+    border-bottom: 2px solid #ddd;
+}
+table.table-sm td {
+    padding: 0.8rem 0.5rem;
+    vertical-align: middle;
+}
+table.table-success-light {
+    background-color: rgba(28, 200, 138, 0.08);
+}
+
+/* chart container styling */
+.dashboard-chart {
+    max-width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* responsive adjustments */
+@media (max-width: 576px) {
+    .container {
+        padding: 0 1rem;
+    }
+    .rating-form {
+        flex-wrap: wrap;
+    }
+    .form-rating {
+        max-width: 100%;
+        margin-bottom: 0.3rem;
+    }
+    .table-sm th, .table-sm td {
+        padding: 0.5rem 0.3rem;
+        font-size: 0.85rem;
+    }
+}
